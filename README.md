@@ -1,5 +1,6 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/lightning.gif" height="30px" width="30px"> I'm Minn ArKar</h1>
-<h3 align="center">Full-Stack Developer | AI-Driven Software Engineer</h3>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/lightning.gif" height="30px" width="30px"> I'm ArKar Minn</h1>
+
+<h3 align="center">Full-Stack Developer | Backend Systems & AI Applications</h3>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=VenuxAK">
@@ -10,9 +11,10 @@
 <img src="https://i.pinimg.com/originals/22/16/5b/22165b850f5da24a7c5114fa99e411b2.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 🌱 I'm currently exploring advanced system architecture and distributed systems
-- 🔭 I'm looking to collaborate on robust full-stack applications and open-source tools
 
+I enjoy building software from the ground up, from data models and APIs to the interfaces people use. My interests span full-stack development, backend architecture, and practical AI applications.
+
+I learn by making projects, trying new tools, and refining how the parts of a system fit together. I also enjoy collaborating on useful products and open-source work.
 
 ## 🧠 My Focus Areas
 - Full-Stack Web Development
@@ -76,9 +78,9 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/ar-kar-minn-b20623238"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Minn ArKar's LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arkar-minn"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Minn ArKar's LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:minnarkar68@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Minn ArKar's Email"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://venuxlabs.com"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
+  <a href="https://portfolio.venuxlabs.com"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
 </p>
 
 <div align="center">
